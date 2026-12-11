@@ -1,0 +1,117 @@
+.navbar {
+    width: 100%;
+    min-height: 88px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #faf7f2;
+    border-bottom: 1px solid #e9ded5;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-brand {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.brand-name {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    color: #49372f;
+}
+
+.brand-subtitle {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #a18473;
+    margin-top: 7px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #51443d;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ad8873;
+}
+
+.nav-links .nav-booking {
+    padding: 13px 22px;
+    background: #594238;
+    color: #fffaf5;
+    transition: background 0.3s ease;
+}
+
+.nav-links .nav-booking:hover {
+    background: #896b58;
+    color: white;
+}
+
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.mobile-menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: #49372f;
+    margin: 6px 0;
+}
+
+@media (max-width: 850px) {
+    .navbar {
+        padding: 0 5%;
+        min-height: 76px;
+    }
+
+    .mobile-menu-toggle {
+        display: block;
+        z-index: 1002;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        padding: 28px 5%;
+        background: #faf7f2;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+        border-bottom: 1px solid #e9ded5;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .nav-links .nav-booking {
+        text-align: center;
+    }
+}
