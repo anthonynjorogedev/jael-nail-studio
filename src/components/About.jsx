@@ -6,7 +6,7 @@ function About() {
         <section className="about-section" id="about">
             <div className="about-image">
                 <img
-                    src="/images/jael-hero.jpg"
+                    src="/images/jael-hero.webp"
                     alt="Nail artistry at JAEL Nail Studio"
                     loading="lazy"
                 />

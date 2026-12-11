@@ -4,25 +4,25 @@ import "../styles/Gallery.css";
 
 const galleryImages = [
     {
-        image: "/images/gel-manicure.jpg",
+        image: "/images/gel-manicure.webp",
         title: "The Nude Edit",
         category: "GEL MANICURE",
         className: "gallery-featured",
     },
     {
-        image: "/images/acrylic-nails.jpg",
+        image: "/images/acrylic-nails.webp",
         title: "Sculpted Elegance",
         category: "ACRYLIC NAILS",
         className: "",
     },
     {
-        image: "/images/nail-art.jpg",
+        image: "/images/nail-art.webp",
         title: "Golden Details",
         category: "NAIL ART",
         className: "",
     },
     {
-        image: "/images/nail-extensions.jpg",
+        image: "/images/nail-extensions.webp",
         title: "Classic French",
         category: "NAIL EXTENSIONS",
         className: "",

@@ -39,7 +39,7 @@ function Hero() {
 
             <div className="hero-image-wrapper">
                 <img
-                    src="/images/jael-hero.jpg"
+                    src="/images/jael-hero.webp"
                     alt="Elegant nude manicure at JAEL Nail Studio"
                     className="hero-image"
                     fetchPriority="high"

@@ -9,7 +9,7 @@ const services = [
         description:
             "A polished, glossy finish with beautiful colour and a clean, elegant look.",
         price: "From KSh 1,500",
-        image: "/images/gel-manicure.jpg",
+        image: "/images/gel-manicure.webp",
     },
     {
         number: "02",
@@ -17,7 +17,7 @@ const services = [
         description:
             "Beautifully sculpted extensions with your choice of length, shape and finish.",
         price: "From KSh 2,500",
-        image: "/images/acrylic-nails.jpg",
+        image: "/images/acrylic-nails.webp",
     },
     {
         number: "03",
@@ -25,7 +25,7 @@ const services = [
         description:
             "Creative details and unique designs that bring your personal style to life.",
         price: "From KSh 500",
-        image: "/images/nail-art.jpg",
+        image: "/images/nail-art.webp",
     },
     {
         number: "04",
@@ -33,7 +33,7 @@ const services = [
         description:
             "Elegant extensions designed to complement your hands and personal style.",
         price: "From KSh 2,000",
-        image: "/images/nail-extensions.jpg",
+        image: "/images/nail-extensions.webp",
     },
 ];
 
